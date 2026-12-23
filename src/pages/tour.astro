@@ -1,0 +1,163 @@
+---
+// Migrated from tour.html. Texts, links and images live in content/data/tour.json.
+import data from '../../content/data/tour.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/tour.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"tour"},"styles":["https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='vr.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#061318':'#F1F4F5');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <div id="tour-view" hidden>
+    <section class="tour-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" id="crumb-name">Tour</span></nav>
+        <div class="tour-head">
+          <div class="min-w-0">
+            <div class="chip-row mt-6" id="tour-chips"></div>
+            <h1 class="h-display h-display-sm mt-4" id="tour-title">Tour</h1>
+            <p class="lede mt-3" id="tour-sub"></p>
+          </div>
+          <div class="tour-head-actions">
+            <button type="button" class="btn btn-ghost" id="tour-save"><i data-lucide="bookmark" class="h-4 w-4" aria-hidden="true"></i><span data-save-label>Save</span></button>
+            <button type="button" class="btn btn-ghost" id="tour-share"><i data-lucide="link" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text1', 'text')}>{cms.text('text1')}</span></button>
+          </div>
+        </div>
+        <dl class="spec-strip" id="tour-specs"></dl>
+      </div>
+    </section>
+
+    <section class="viewer-section" aria-label="360° viewer">
+      <div class="wrap">
+        <div class="viewer viewer-main" id="tour-viewer"></div>
+        <div class="viewer-under">
+          <div class="legend" aria-label="Pin legend">
+            <span class="legend-item"><span class="legend-pin legend-info" aria-hidden="true"></span><span {...cms.field('text2', 'text')}>{cms.text('text2')}</span></span>
+            <span class="legend-item"><span class="legend-pin legend-scene" aria-hidden="true"></span><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span></span>
+            <span class="legend-item legend-kbd"><kbd>←</kbd><kbd>→</kbd> <span {...cms.field('text4', 'text')}>{cms.text('text4')}</span> <kbd>+</kbd><kbd>−</kbd> <span {...cms.field('text5', 'text')}>{cms.text('text5')}</span> <kbd {...cms.field('text6', 'text')}>{cms.text('text6')}</kbd> <span {...cms.field('text7', 'text')}>{cms.text('text7')}</span></span>
+          </div>
+          <p {...cms.field('text8', 'text', { class: "legend-note" })}>{cms.text('text8')}</p>
+        </div>
+        <div class="film" aria-label="Scenes">
+          <div class="film-head"><p {...cms.field('text9', 'text', { class: "index-mark" })}>{cms.text('text9')}</p><p class="mono film-count" id="film-count"></p></div>
+          <div class="film-strip" id="tour-film"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap tour-layout">
+        <div class="min-w-0">
+          <div class="tabs" data-tabs>
+            <div class="tab-list" role="tablist" aria-label="About this tour">
+              <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" {...cms.field('text10', 'text')}>{cms.text('text10')}</button>
+              <button type="button" role="tab" id="tab-included" aria-controls="panel-included" aria-selected="false" tabindex="-1" {...cms.field('text11', 'text')}>{cms.text('text11')}</button>
+              <button type="button" role="tab" id="tab-practical" aria-controls="panel-practical" aria-selected="false" tabindex="-1" {...cms.field('text12', 'text')}>{cms.text('text12')}</button>
+              <button type="button" role="tab" id="tab-faq" aria-controls="panel-faq" aria-selected="false" tabindex="-1" {...cms.field('text13', 'text')}>{cms.text('text13')}</button>
+            </div>
+            <div class="tab-panel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+              <div id="tour-overview"></div>
+            </div>
+            <div class="tab-panel" role="tabpanel" id="panel-included" aria-labelledby="tab-included" tabindex="0" hidden>
+              <div class="incl-grid">
+                <div><h3 class="panel-h"><i data-lucide="check" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text14', 'text')}>{cms.text('text14')}</span></h3><ul class="tick-list" id="tour-includes"></ul></div>
+                <div><h3 class="panel-h"><i data-lucide="minus" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text15', 'text')}>{cms.text('text15')}</span></h3><ul class="tick-list tick-list-x" id="tour-excludes"></ul></div>
+              </div>
+              <p class="note-box mt-6"><i data-lucide="ticket" class="h-4 w-4 shrink-0" aria-hidden="true"></i><span id="tour-entry"></span></p>
+            </div>
+            <div class="tab-panel" role="tabpanel" id="panel-practical" aria-labelledby="tab-practical" tabindex="0" hidden>
+              <dl class="practical" id="tour-practical"></dl>
+            </div>
+            <div class="tab-panel" role="tabpanel" id="panel-faq" aria-labelledby="tab-faq" tabindex="0" hidden>
+              <div class="faq-list" id="tour-faq"></div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="book-card" aria-labelledby="bk-title">
+          <p {...cms.field('text16', 'text', { class: "index-mark" })}>{cms.text('text16')}</p>
+          <h2 id="bk-title" {...cms.field('text17', 'text', { class: "book-card-title" })}>{cms.text('text17')}</h2>
+          <p class="book-price"><small {...cms.field('text18', 'text')}>{cms.text('text18')}</small> <b class="mono" id="bk-price">৳0</b> <small {...cms.field('text19', 'text')}>{cms.text('text19')}</small></p>
+          <div class="field">
+            <span id="bk-group-label" {...cms.field('text20', 'text', { class: "field-label" })}>{cms.text('text20')}</span>
+            <div class="stepper" role="group" aria-labelledby="bk-group-label">
+              <button type="button" data-bk-step="-1" aria-label="Fewer guests"><i data-lucide="minus" class="h-4 w-4" aria-hidden="true"></i></button>
+              <output id="bk-group" class="mono" aria-live="polite">2</output>
+              <button type="button" data-bk-step="1" aria-label="More guests"><i data-lucide="plus" class="h-4 w-4" aria-hidden="true"></i></button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bk-lang" {...cms.field('text21', 'text', { class: "field-label" })}>{cms.text('text21')}</label>
+            <div class="select-wrap"><select id="bk-lang" class="select"></select><i data-lucide="chevron-down" class="select-chev h-4 w-4" aria-hidden="true"></i></div>
+          </div>
+          <div class="book-next">
+            <p class="field-label"><span {...cms.field('text22', 'text')}>{cms.text('text22')}</span> <span {...cms.field('text23', 'text', { class: "sample" })}>{cms.text('text23')}</span></p>
+            <p class="mono" id="bk-next">—</p>
+          </div>
+          <p class="book-est"><span {...cms.field('text24', 'text')}>{cms.text('text24')}</span><b class="mono" id="bk-est">৳0</b></p>
+          <a id="bk-book" {...cms.field('link3', 'link', { class: "btn btn-coral w-full justify-center" })}><span data-cms-text>{cms.text('link3.text')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          <a id="bk-wa" {...cms.field('link4', 'link', { class: "btn btn-wa w-full justify-center" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link4.text')}</span></a>
+          <p {...cms.field('text25', 'text', { class: "book-note" })}>{cms.text('text25')}</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-tight" aria-labelledby="related-title">
+      <div class="wrap">
+        <div class="section-head section-head-tight">
+          <div><p {...cms.field('text26', 'text', { class: "index-mark" })}>{cms.text('text26')}</p><h2 id="related-title" {...cms.field('text27', 'text', { class: "h-section h-section-sm mt-3" })}>{cms.text('text27')}</h2></div>
+          <a {...cms.field('link5', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link5.text')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+        </div>
+        <div class="related-grid" id="related-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-tight pt-0" id="recent-wrap" hidden aria-labelledby="recent-title">
+      <div class="wrap">
+        <p id="recent-title" {...cms.field('text28', 'text', { class: "index-mark" })}>{cms.text('text28')}</p>
+        <div class="recent-strip mt-4" id="recent-strip"></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section" id="tour-missing" hidden>
+    <div class="wrap">
+      <div class="empty-state empty-state-lg">
+        <span class="empty-mark" aria-hidden="true"><i data-lucide="compass" class="h-7 w-7"></i></span>
+        <p {...cms.field('text29', 'text', { class: "index-mark" })}>{cms.text('text29')}</p>
+        <h1 {...cms.field('text30', 'text', { class: "h-section mt-3" })}>{cms.text('text30')}</h1>
+        <p {...cms.field('text31', 'text')}>{cms.text('text31')}</p>
+        <div class="flex flex-wrap justify-center gap-3"><a {...cms.field('link6', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link6.text')}</span></a><a {...cms.field('link7', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link7.text')}</span></a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="sticky-bar" id="sticky-bar" hidden>
+  <div class="sticky-inner">
+    <p><small {...cms.field('text32', 'text')}>{cms.text('text32')}</small> <b class="mono" id="sb-price">৳0</b> <small {...cms.field('text33', 'text')}>{cms.text('text33')}</small></p>
+    <a id="sb-book" {...cms.field('link8', 'link', { class: "btn btn-coral" })}><span data-cms-text>{cms.text('link8.text')}</span></a>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/viewer.js"></script>
+<script is:inline src="/assets/js/tour.js"></script>
+
+</BaseLayout>

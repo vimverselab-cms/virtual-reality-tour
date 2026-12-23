@@ -1,0 +1,91 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Tours",
+    "href": "/#tours",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Copy link",
+  "text2": "Info pin — opens a short note",
+  "text3": "Scene pin — walks to the next scene",
+  "text4": "pan ·",
+  "text5": "zoom ·",
+  "text6": "Esc",
+  "text7": "close",
+  "text8": "360° previews are recorded panoramas, not live cameras, and may be several months old.",
+  "text9": "Scenes",
+  "text10": "Overview",
+  "text11": "What's included",
+  "text12": "Practical info",
+  "text13": "FAQ",
+  "text14": "Included",
+  "text15": "Not included",
+  "text16": "Guided visit",
+  "text17": "Book a guided tour",
+  "text18": "from",
+  "text19": "per person",
+  "text20": "Group size",
+  "text21": "Language",
+  "text22": "Next available slot",
+  "text23": "demo",
+  "text24": "Estimate",
+  "link3": {
+    "text": "Book a guided tour",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text25": "Shown availability is a demo snapshot. The studio confirms the real slot on WhatsApp; nothing is reserved or charged here.",
+  "text26": "More like this",
+  "text27": "Related tours",
+  "link5": {
+    "text": "All tours",
+    "href": "/#tours",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text28": "Recently viewed",
+  "text29": "Tour not found",
+  "text30": "This tour is not in our catalogue.",
+  "text31": "The link may be old, or the tour may have been retired. Browse the tours we record today.",
+  "link6": {
+    "text": "Back to tours",
+    "href": "/#tours",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Meet the guides",
+    "href": "/guides",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "from",
+  "text33": "/ person",
+  "link8": {
+    "text": "Book a guided tour",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link2": {
+    "text": "Guides",
+    "href": "/guides",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Guide profile",
+  "text2": "About",
+  "text3": "Tours led",
+  "text4": "Guest note",
+  "text5": "sample",
+  "text6": "A sample quote for this theme. Replace it with real, permitted feedback.",
+  "text7": "Usual slots",
+  "text8": "demo",
+  "text9": "These are the guide's usual weekly slots. Real availability is confirmed by the studio on WhatsApp.",
+  "text10": "Book with this guide",
+  "text11": "Tour",
+  "text12": "Next demo slot",
+  "text13": "Guide fee",
+  "link3": {
+    "text": "Book a guided tour",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text14": "The guide is pre-filled on the booking page. Nothing is reserved until the studio confirms.",
+  "text15": "Guide not found",
+  "text16": "We could not find that guide.",
+  "text17": "The profile may have moved. See everyone on the roster today.",
+  "link5": {
+    "text": "Meet all guides",
+    "href": "/guides",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Browse tours",
+    "href": "/#tours",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

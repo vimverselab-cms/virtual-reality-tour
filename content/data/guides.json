@@ -1,0 +1,39 @@
+{
+  "link1": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Guides",
+  "text2": "Guides",
+  "text3": "Choose who walks you through it.",
+  "text4": "Filter by language, city and what they love talking about. Years and languages are what guides tell us; ratings are sample figures for this theme. We do not show certifications or awards we cannot check.",
+  "text5": "Search guides",
+  "text6": "Language",
+  "text7": "City",
+  "text8": "Specialty",
+  "text9": "Sort",
+  "text10": "Reset filters",
+  "text11": "No guides match",
+  "text12": "Try another language or city. For a private group we can often find a guide on request.",
+  "text13": "Clear filters",
+  "link2": {
+    "text": "Ask on WhatsApp",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text14": "Private groups",
+  "text15": "Want one guide just for your family or class?",
+  "text16": "Add a private guide when you book. It is one flat fee on top of the per-person price, shown before you send.",
+  "link3": {
+    "text": "Book a guided tour",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

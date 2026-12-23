@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#0B4A57",
+    "primaryContrast": "#FFFFFF",
+    "background": "#F1F4F5",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E8EEF0",
+    "text": "#0C1A20",
+    "muted": "#5A6E76",
+    "border": "#DCE5E7"
+  },
+  "fonts": {
+    "heading": "'Outfit', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Inter', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "0.75rem",
+  "containerWidth": "80rem"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Privacy, Terms, Booking and Refund Policy — Drishti 360 Studio",
+  "description": "How we handle your details, how booking requests are confirmed, cancellations and refunds, entry fees at venues, and what our recorded 360° previews are.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1780247473531-02c1cad72d4e?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, Terms, Booking and Refund Policy — Drishti 360 Studio",
+    "description": "How we handle your details, how booking requests are confirmed, cancellations and refunds, entry fees at venues, and what our recorded 360° previews are.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Privacy, Terms, Booking and Refund Policy — Drishti 360 Studio",
+    "description": "How we handle your details, how booking requests are confirmed, cancellations and refunds, entry fees at venues, and what our recorded 360° previews are."
+  },
+  "schema": null,
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F1F4F5\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

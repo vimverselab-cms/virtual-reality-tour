@@ -1,0 +1,100 @@
+---
+// Migrated from guide.html. Texts, links and images live in content/data/guide.json.
+import data from '../../content/data/guide.json';
+import { createCms } from '../cms/attrs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const cms = createCms(data);
+---
+
+<BaseLayout
+  file="content/data/guide.json"
+  theme={{"lang":"en","htmlAttrs":{"dir":"ltr"},"bodyAttrs":{"data-page":"guide"},"styles":["https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap","/assets/css/style.css","/theme-bridge.css"]}}
+>
+  <Fragment slot="head">
+    <script is:inline>(function(){try{var k='vr.theme.v1',s=localStorage.getItem(k),d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;var r=document.documentElement;if(d)r.classList.add('dark');document.querySelector('meta[name=theme-color]').setAttribute('content',d?'#061318':'#F1F4F5');}catch(e){}})();</script>
+    <script is:inline src="https://cdn.tailwindcss.com"></script>
+    <script is:inline src="/assets/js/tailwind.config.js"></script>
+    <script is:inline src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  </Fragment>
+
+<div id="site-header"></div>
+
+<main id="main">
+  <div id="guide-view" hidden>
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a {...cms.field('link1', 'link')}><span data-cms-text>{cms.text('link1.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><i data-lucide="chevron-right" class="h-3.5 w-3.5" aria-hidden="true"></i><span aria-current="page" id="g-crumb">Guide</span></nav>
+        <div class="profile-head">
+          <span class="avatar avatar-xl" id="g-avatar" aria-hidden="true">NJ</span>
+          <div class="min-w-0">
+            <p {...cms.field('text1', 'text', { class: "index-mark" })}>{cms.text('text1')}</p>
+            <h1 class="h-display h-display-sm mt-3" id="g-name">Guide</h1>
+            <p class="lede mt-2" id="g-langs"></p>
+            <div class="chip-row mt-4" id="g-specs"></div>
+          </div>
+        </div>
+        <dl class="spec-strip" id="g-stats"></dl>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap tour-layout">
+        <div class="min-w-0">
+          <h2 class="panel-h"><i data-lucide="user-round" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text2', 'text')}>{cms.text('text2')}</span></h2>
+          <p class="lede mt-3" id="g-bio"></p>
+
+          <h2 class="panel-h mt-12"><i data-lucide="scan-eye" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text3', 'text')}>{cms.text('text3')}</span></h2>
+          <div class="led-grid mt-4" id="g-tours"></div>
+
+          <figure class="quote-block mt-12">
+            <p class="index-mark"><span {...cms.field('text4', 'text')}>{cms.text('text4')}</span> <span {...cms.field('text5', 'text', { class: "sample" })}>{cms.text('text5')}</span></p>
+            <blockquote id="g-quote"></blockquote>
+            <figcaption {...cms.field('text6', 'text')}>{cms.text('text6')}</figcaption>
+          </figure>
+
+          <h2 class="panel-h mt-12"><i data-lucide="calendar-days" class="h-4 w-4" aria-hidden="true"></i><span {...cms.field('text7', 'text')}>{cms.text('text7')}</span> <span {...cms.field('text8', 'text', { class: "sample" })}>{cms.text('text8')}</span></h2>
+          <div class="slot-pills mt-4" id="g-slots"></div>
+          <p {...cms.field('text9', 'text', { class: "book-note mt-3" })}>{cms.text('text9')}</p>
+        </div>
+
+        <aside class="book-card" aria-labelledby="gb-title">
+          <p {...cms.field('text10', 'text', { class: "index-mark" })}>{cms.text('text10')}</p>
+          <h2 class="book-card-title" id="gb-title"><span id="gb-name">Book a guided tour</span></h2>
+          <div class="field">
+            <label for="gb-tour" {...cms.field('text11', 'text', { class: "field-label" })}>{cms.text('text11')}</label>
+            <div class="select-wrap"><select id="gb-tour" class="select"></select><i data-lucide="chevron-down" class="select-chev h-4 w-4" aria-hidden="true"></i></div>
+          </div>
+          <div class="book-next">
+            <p {...cms.field('text12', 'text', { class: "field-label" })}>{cms.text('text12')}</p>
+            <p class="mono" id="gb-next">—</p>
+          </div>
+          <p class="book-est"><span {...cms.field('text13', 'text')}>{cms.text('text13')}</span><b class="mono" id="gb-price">৳0</b></p>
+          <a id="gb-book" {...cms.field('link3', 'link', { class: "btn btn-coral w-full justify-center" })}><span data-cms-text>{cms.text('link3.text')}</span><i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i></a>
+          <a id="gb-wa" {...cms.field('link4', 'link', { class: "btn btn-wa w-full justify-center" })}><i data-lucide="message-circle" class="h-4 w-4" aria-hidden="true"></i><span data-cms-text>{cms.text('link4.text')}</span></a>
+          <p {...cms.field('text14', 'text', { class: "book-note" })}>{cms.text('text14')}</p>
+        </aside>
+      </div>
+    </section>
+  </div>
+
+  <section class="section" id="guide-missing" hidden>
+    <div class="wrap">
+      <div class="empty-state empty-state-lg">
+        <span class="empty-mark" aria-hidden="true"><i data-lucide="user-x" class="h-7 w-7"></i></span>
+        <p {...cms.field('text15', 'text', { class: "index-mark" })}>{cms.text('text15')}</p>
+        <h1 {...cms.field('text16', 'text', { class: "h-section mt-3" })}>{cms.text('text16')}</h1>
+        <p {...cms.field('text17', 'text')}>{cms.text('text17')}</p>
+        <div class="flex flex-wrap justify-center gap-3"><a {...cms.field('link5', 'link', { class: "btn btn-primary" })}><span data-cms-text>{cms.text('link5.text')}</span></a><a {...cms.field('link6', 'link', { class: "btn btn-ghost" })}><span data-cms-text>{cms.text('link6.text')}</span></a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+<script is:inline src="/assets/js/config.js"></script>
+<script is:inline src="/assets/js/data.js"></script>
+<script is:inline src="/assets/js/store.js"></script>
+<script is:inline src="/assets/js/guides.js"></script>
+
+</BaseLayout>

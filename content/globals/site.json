@@ -1,0 +1,16 @@
+{
+  "name": "Drishti 360 Studio",
+  "tagline": "Look around first. Then go.",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Drishti 360 Studio",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "hello@drishti360.example",
+  "phone": "01712-000003",
+  "address": "Level 2, 14 Armanitola Lane, Old Dhaka 1100",
+  "social": []
+}

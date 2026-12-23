@@ -1,0 +1,56 @@
+{
+  "title": "360° Tour and Guided Visit — Drishti 360 Studio",
+  "description": "Drag to look around a recorded 360° tour, read the guides' notes on each scene, then book a small-group guided visit. Availability shown is a demo snapshot confirmed on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1780247473531-02c1cad72d4e?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "360° Tour and Guided Visit — Drishti 360 Studio",
+    "description": "Drag to look around a recorded 360° tour, read the guides' notes on each scene, then book a small-group guided visit. Availability shown is a demo snapshot confirmed on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "360° Tour and Guided Visit — Drishti 360 Studio",
+    "description": "Drag to look around a recorded 360° tour, read the guides' notes on each scene, then book a small-group guided visit. Availability shown is a demo snapshot confirmed on WhatsApp."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "TouristAttraction",
+      "name": "Lalbagh Fort",
+      "description": "A 17th-century Mughal fort in Old Dhaka with the tomb of Pari Bibi, a three-domed mosque and the Diwan-i-Aam.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": "BD"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Guided tour",
+      "name": "Guided visit with a 360° preview",
+      "provider": {
+        "@type": "TravelAgency",
+        "name": "Drishti 360 Studio"
+      },
+      "areaServed": "Bangladesh",
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "BDT",
+        "price": "1200",
+        "description": "Indicative guide fee per person; entry fees separate"
+      }
+    }
+  ],
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F1F4F5\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}

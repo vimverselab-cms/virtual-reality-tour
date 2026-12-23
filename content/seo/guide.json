@@ -1,0 +1,35 @@
+{
+  "title": "Guide Profile — Drishti 360 Studio",
+  "description": "A guide's languages, specialties, years of experience, the tours they lead and their usual weekly slots, with a booking card that pre-fills the guide.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1780247473531-02c1cad72d4e?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Guide Profile — Drishti 360 Studio",
+    "description": "A guide's languages, specialties, years of experience, the tours they lead and their usual weekly slots, with a booking card that pre-fills the guide.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Guide Profile — Drishti 360 Studio",
+    "description": "A guide's languages, specialties, years of experience, the tours they lead and their usual weekly slots, with a booking card that pre-fills the guide."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "Guide profile",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Drishti 360 Studio"
+    }
+  },
+  "head": [
+    "<meta name=\"theme-color\" content=\"#F1F4F5\">",
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\" type=\"image/svg+xml\">",
+    "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">"
+  ]
+}
